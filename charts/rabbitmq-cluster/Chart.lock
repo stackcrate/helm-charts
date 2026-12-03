@@ -1,9 +1,9 @@
 dependencies:
 - name: stackcrate-common
   repository: file://../stackcrate-common
-  version: 1.0.2
+  version: 1.0.3
 - name: rabbitmq-topology
   repository: file://../rabbitmq-topology
-  version: 1.2.1
-digest: sha256:cd93aa9d4bca591094f023711871f4e1201be00a1952a64f3da5409cd11127f4
-generated: "2026-12-03T13:10:22.809887+01:00"
+  version: 1.2.2
+digest: sha256:60342fbc697c0774aa0d30bcffcf62e9ca0438fbb32ac69ee326333ef6e46147
+generated: "2026-12-03T13:28:43.688484+01:00"

@@ -3,7 +3,7 @@ apiVersion: v2
 name: rabbitmq-cluster
 description: Helm chart to define a RabbitMQ cluster via official rabbitmq.com CRDs (RabbitmqCluster).
 type: application
-version: 3.4.0
+version: 3.4.1
 # renovate: datasource=docker depName=ghcr.io/rabbitmq/cluster-operator
 appVersion: 2.23.0
 home: https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
@@ -20,9 +20,9 @@ keywords:
   - amqp
 dependencies:
   - name: stackcrate-common
-    version: 1.0.2
+    version: 1.0.3
     repository: "file://../stackcrate-common"
   - name: rabbitmq-topology
-    version: 1.2.1
+    version: 1.2.2
     repository: "file://../rabbitmq-topology"
     condition: rabbitmq-topology.enabled
