@@ -4,7 +4,7 @@
 
 Helm Chart for deploying n8n on Kubernetes, a fair-code workflow automation platform with native AI capabilities for technical teams. Easily automate tasks across different services.
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 
 ## Maintainers
 
@@ -14,7 +14,7 @@ Helm Chart for deploying n8n on Kubernetes, a fair-code workflow automation plat
 
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 * <https://github.com/n8n-io/n8n>
 * <https://n8n.io/>
 
