@@ -1,0 +1,285 @@
+apiVersion: v1
+entries:
+  csa-exporter:
+  - apiVersion: v2
+    appVersion: 0.3.1
+    created: "2026-12-03T13:20:08.002743792Z"
+    description: A Helm chart for Kubernetes to scrape the CSA stats API.
+    digest: b5ad620d16e62c677b0950c107109fa55fc68d9d2eaad622385e5fa00a265085
+    home: https://github.com/stackcrate/helm-charts
+    keywords:
+    - csa
+    - exporter
+    - prometheus
+    maintainers:
+    - name: vquie
+      url: https://github.com/vquie
+    name: csa-exporter
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/csa-exporter-0.1.5/csa-exporter-0.1.5.tgz
+    version: 0.1.5
+  n8n:
+  - apiVersion: v2
+    appVersion: 2.49.8
+    created: "2026-12-03T13:20:08.144371217Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: 0.12.1
+    description: Helm Chart for deploying n8n on Kubernetes, a fair-code workflow
+      automation platform with native AI capabilities for technical teams. Easily
+      automate tasks across different services.
+    digest: 817dde96ed1075776fdf2996daba82c72f7935d0e6d874fa1e7058b364002e2a
+    home: https://github.com/stackcrate/helm-charts
+    icon: https://avatars.githubusercontent.com/u/45487711?s=200&v=4
+    keywords:
+    - Workflow Automation
+    - Workflow
+    - iPaaS
+    - integration-framework
+    - low-code-platform
+    - low-code
+    maintainers:
+    - name: vquie
+      url: https://github.com/vquie
+    name: n8n
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    - https://github.com/n8n-io/n8n
+    - https://n8n.io/
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/n8n-1.17.1/n8n-1.17.1.tgz
+    version: 1.17.1
+  openai-mcp-tunnel:
+  - annotations:
+      artifacthub.io/links: |
+        - name: Source
+          url: https://github.com/openai/tunnel-client
+        - name: Secure MCP Tunnel guide
+          url: https://developers.openai.com/api/docs/guides/secure-mcp-tunnels
+    apiVersion: v2
+    appVersion: 0.0.20
+    created: "2026-12-03T13:20:08.273947297Z"
+    description: A Helm chart for running the OpenAI Secure MCP Tunnel client in Kubernetes.
+    digest: 7f76f2a79160ef45f4fa502464c79b77159192fb0bc45f3d7fdfe94f3d22b1a1
+    home: https://github.com/stackcrate/helm-charts
+    keywords:
+    - openai
+    - mcp
+    - tunnel
+    - codex
+    - chatgpt
+    maintainers:
+    - name: vquie
+      url: https://github.com/vquie
+    name: openai-mcp-tunnel
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    - https://github.com/openai/tunnel-client
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/openai-mcp-tunnel-0.2.2/openai-mcp-tunnel-0.2.2.tgz
+    version: 0.2.2
+  powerdns-recursor:
+  - apiVersion: v2
+    appVersion: 5.4.9
+    created: "2026-12-03T13:20:08.463129955Z"
+    description: Helm chart for deploying PowerDNS Recursor on Kubernetes
+    digest: 770b801adb731c6de08209c2307f16b02fb9d0e4ae091bbb15ff65ed267ebf34
+    home: https://github.com/stackcrate/helm-charts
+    icon: https://avatars.githubusercontent.com/u/1282630?s=200&v=4
+    keywords:
+    - dns
+    - powerdns
+    - recursor
+    name: powerdns-recursor
+    sources:
+    - https://github.com/PowerDNS/pdns
+    - https://www.powerdns.com
+    - https://www.powerdns.com/powerdns-recursor
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/powerdns-recursor-0.4.16/powerdns-recursor-0.4.16.tgz
+    version: 0.4.16
+  rabbitmq-cluster:
+  - apiVersion: v2
+    appVersion: 2.23.0
+    created: "2026-12-03T13:20:08.605948266Z"
+    dependencies:
+    - name: stackcrate-common
+      repository: file://../stackcrate-common
+      version: 1.0.3
+    - condition: rabbitmq-topology.enabled
+      name: rabbitmq-topology
+      repository: file://../rabbitmq-topology
+      version: 1.2.2
+    description: Helm chart to define a RabbitMQ cluster via official rabbitmq.com
+      CRDs (RabbitmqCluster).
+    digest: b39c29d7cd069dd39080952f3adb553cf7e0f4a6f19d1d8573a92c90292240fd
+    home: https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
+    icon: https://avatars.githubusercontent.com/u/96669?s=200&v=4
+    keywords:
+    - rabbitmq
+    - operator
+    - crd
+    - messaging
+    - amqp
+    name: rabbitmq-cluster
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    - https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
+    - https://github.com/rabbitmq/cluster-operator
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/rabbitmq-cluster-3.4.1/rabbitmq-cluster-3.4.1.tgz
+    version: 3.4.1
+  rabbitmq-cluster-operator:
+  - annotations:
+      license: Apache-2.0
+    apiVersion: v2
+    appVersion: 2.23.0
+    created: "2026-12-03T13:20:08.745164506Z"
+    dependencies:
+    - alias: msgTopologyOperator
+      condition: msgTopologyOperator.enabled
+      name: rabbitmq-topology-operator
+      repository: file://../rabbitmq-topology-operator
+      version: 0.4.4
+    description: Helm chart to deploy the official RabbitMQ Cluster Operator and optionally
+      include the Messaging Topology Operator chart.
+    digest: c281e7e533791dfb63bfbcc39f7a6b1345e691ea5c1d1a467655923ebe5299e9
+    home: https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
+    icon: https://avatars.githubusercontent.com/u/96669?s=200&v=4
+    keywords:
+    - rabbitmq
+    - operator
+    - crd
+    - messaging
+    - amqp
+    name: rabbitmq-cluster-operator
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    - https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
+    - https://github.com/rabbitmq/cluster-operator
+    - https://github.com/rabbitmq/messaging-topology-operator
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/rabbitmq-cluster-operator-0.4.9/rabbitmq-cluster-operator-0.4.9.tgz
+    version: 0.4.9
+  rabbitmq-topology:
+  - apiVersion: v2
+    appVersion: 1.20.3
+    created: "2026-12-03T13:20:08.867805235Z"
+    dependencies:
+    - name: stackcrate-common
+      repository: file://../stackcrate-common
+      version: 1.0.3
+    description: Helm chart to manage RabbitMQ topology resources via RabbitMQ Topology
+      Operator CRDs.
+    digest: 64b3efd3869b7d66949d30e46888d8cda51276604a405eb127f2f6d1a46303cb
+    home: https://www.rabbitmq.com/kubernetes/operator/using-topology-operator
+    icon: https://avatars.githubusercontent.com/u/96669?s=200&v=4
+    keywords:
+    - rabbitmq
+    - topology
+    - operator
+    - messaging
+    - amqp
+    name: rabbitmq-topology
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    - https://www.rabbitmq.com/kubernetes/operator/using-topology-operator
+    - https://github.com/rabbitmq/messaging-topology-operator
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/rabbitmq-topology-1.2.2/rabbitmq-topology-1.2.2.tgz
+    version: 1.2.2
+  rabbitmq-topology-operator:
+  - annotations:
+      license: Apache-2.0
+    apiVersion: v2
+    appVersion: 1.20.3
+    created: "2026-12-03T13:20:09.068596041Z"
+    description: Helm chart to deploy the official RabbitMQ Messaging Topology Operator.
+    digest: d2bca44f1a36f1a51f99e38a5b2195632453e6ab14848fcbd4211e05fe9e4062
+    home: https://www.rabbitmq.com/kubernetes/operator/using-topology-operator
+    icon: https://avatars.githubusercontent.com/u/96669?s=200&v=4
+    keywords:
+    - rabbitmq
+    - topology
+    - operator
+    - messaging
+    - amqp
+    name: rabbitmq-topology-operator
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    - https://www.rabbitmq.com/kubernetes/operator/using-topology-operator
+    - https://github.com/rabbitmq/messaging-topology-operator
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/rabbitmq-topology-operator-0.4.4/rabbitmq-topology-operator-0.4.4.tgz
+    version: 0.4.4
+  rspamd:
+  - apiVersion: v2
+    appVersion: 4.3.1
+    created: "2026-12-03T13:20:09.217307154Z"
+    description: A Helm chart for deploying Rspamd on Kubernetes
+    digest: a2f4a327cfca4f14e30b2f542889a55ce8346a1502848ac770b402929b67f944
+    home: https://github.com/stackcrate/helm-charts
+    icon: https://avatars.githubusercontent.com/u/21975367?s=200&v=4
+    keywords:
+    - rspamd
+    - spam-filter
+    - mta
+    - email
+    maintainers:
+    - name: vquie
+      url: https://github.com/vquie
+    name: rspamd
+    sources:
+    - https://github.com/rspamd/rspamd
+    - https://rspamd.com
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/rspamd-1.8.1/rspamd-1.8.1.tgz
+    version: 1.8.1
+  snds-exporter:
+  - apiVersion: v2
+    appVersion: v0.2.4
+    created: "2026-12-03T13:20:09.440324056Z"
+    description: A Helm chart for running the snds-exporter with OAuth token files
+      in Kubernetes.
+    digest: 5a9db5993cb406b93adda669accabb4286eb29dacc0fe49c4af884f816e7b59c
+    home: https://github.com/stackcrate/helm-charts
+    keywords:
+    - snds
+    - exporter
+    - prometheus
+    - microsoft
+    maintainers:
+    - name: vquie
+      url: https://github.com/vquie
+    name: snds-exporter
+    sources:
+    - https://github.com/stackcrate/helm-charts
+    type: application
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/snds-exporter-0.2.6/snds-exporter-0.2.6.tgz
+    version: 0.2.6
+  stackcrate-common:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-03T13:20:09.560582443Z"
+    description: A Helm library chart for common templates
+    digest: d9b09e2cfd86d40545f1c624137509f0f9776f883b5a163dbacc3c62f00e41e3
+    name: stackcrate-common
+    type: library
+    urls:
+    - https://github.com/stackcrate/helm-charts/releases/download/stackcrate-common-1.0.3/stackcrate-common-1.0.3.tgz
+    version: 1.0.3
+generated: "2026-12-03T13:20:09.560589226Z"
