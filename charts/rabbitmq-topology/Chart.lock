@@ -2,5 +2,5 @@ dependencies:
 - name: stackcrate-common
   repository: file://../stackcrate-common
   version: 1.0.2
-digest: sha256:ed4163e72f3b9f0e40df513d90de7104dd81eb0cfb61889e909a584882c001ef
-generated: "2026-03-23T09:14:42.540732+01:00"
+digest: sha256:ea73ca4a1f4b9f01a83863bdcf7311c13598e0f91eeb4b5a3162b7f75b598d02
+generated: "2026-12-03T13:09:22.59748+01:00"

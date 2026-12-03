@@ -5,5 +5,5 @@ dependencies:
 - name: rabbitmq-topology
   repository: file://../rabbitmq-topology
   version: 1.2.1
-digest: sha256:57987f2a9f648e7c1cea16bcc2cdd2d713a7ff1cdf4e48d816befd5f2ec6af92
-generated: "2026-09-23T13:18:34.996484673+02:00"
+digest: sha256:cd93aa9d4bca591094f023711871f4e1201be00a1952a64f3da5409cd11127f4
+generated: "2026-12-03T13:10:22.809887+01:00"
