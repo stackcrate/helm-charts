@@ -102,7 +102,7 @@ crdUpgrade:
     # -- Kubectl image registry.
     registry: ghcr.io
     # -- Kubectl image repository.
-    repository: klicktipp/kubectl
+    repository: stackcrate/kubectl
     # -- Kubectl image tag.
     tag: 1.36.3
     # -- Kubectl image digest in the form `sha256:...`; overrides `crdUpgrade.image.tag` when set.

@@ -1,6 +1,6 @@
 dependencies:
-- name: klicktipp-common
-  repository: file://../klicktipp-common
+- name: stackcrate-common
+  repository: file://../stackcrate-common
   version: 1.0.2
 digest: sha256:ed4163e72f3b9f0e40df513d90de7104dd81eb0cfb61889e909a584882c001ef
 generated: "2026-03-23T09:14:42.540732+01:00"

@@ -4,7 +4,7 @@
   "semanticCommits": "enabled",
   "ignorePresets": ["docker:pinDigests", ":pinDevDependencies"],
   "gitIgnoredAuthors": [
-    "/^[0-9]+\\+klicktipp-helm-docs-bot\\[bot\\]@users\\.noreply\\.github\\.com$/"
+    "/^[0-9]+\\+stackcrate-helm-docs-bot\\[bot\\]@users\\.noreply\\.github\\.com$/"
   ],
   "packageRules": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "description": "Automerge minor, patch, pin, and digest updates for openai-tunnel-client",
-      "matchPackageNames": ["ghcr.io/klicktipp/openai-tunnel-client"],
+      "matchPackageNames": ["ghcr.io/stackcrate/openai-tunnel-client"],
       "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
       "automerge": true
     },

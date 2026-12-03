@@ -8,7 +8,7 @@ Helm chart to define a RabbitMQ cluster via official rabbitmq.com CRDs (Rabbitmq
 
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 * <https://www.rabbitmq.com/kubernetes/operator/operator-overview.html>
 * <https://github.com/rabbitmq/cluster-operator>
 

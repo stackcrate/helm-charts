@@ -1,4 +1,4 @@
-[![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/klicktipp)](https://artifacthub.io/packages/search?repo=klicktipp)
+[![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/stackcrate)](https://artifacthub.io/packages/search?repo=stackcrate)
 
 # KT Helm Charts
 
@@ -9,15 +9,15 @@ Helm's [documentation](https://helm.sh/docs) to get started.
 
 Once Helm has been set up correctly, add the repo as follows:
 ```
-  helm repo add klicktipp https://klicktipp.github.io/helm-charts/
+  helm repo add stackcrate https://stackcrate.github.io/helm-charts/
 ```
 If you had already added this repo earlier, run `helm repo update` to retrieve
 the latest versions of the packages.  You can then run `helm search repo
-klicktipp` to see the charts.
+stackcrate` to see the charts.
 
 To install the `<chart-name>` chart:
 ```
-    helm install my-<chart-name> klicktipp/<chart-name>
+    helm install my-<chart-name> stackcrate/<chart-name>
 ```
 To uninstall the chart:
 ```
@@ -33,7 +33,7 @@ To uninstall the chart:
 * Create a merge request and let it approve and be merged to the `main` branch
 * After successful merging, Github Actions (bot) will automagically create a tag on the `main` branch with the name of the chart and the latest chart version. Example: `redisinsight-0.2.0`.
 * The release workflow now uses GitHub auto-generated release notes (PR-focused `What's Changed`) and updates each chart release description automatically.
-* Now the chart index (in the `gh-pages`) has been updated with the latest chart changes: <https://github.com/klicktipp/helm-charts/blob/gh-pages/index.yaml>
+* Now the chart index (in the `gh-pages`) has been updated with the latest chart changes: <https://github.com/stackcrate/helm-charts/blob/gh-pages/index.yaml>
 
 ## Chart Documentation (values -> README)
 

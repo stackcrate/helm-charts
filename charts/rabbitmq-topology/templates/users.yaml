@@ -5,9 +5,9 @@
 {{- range $name, $user := .Values.rabbitmq.topology.users }}
 {{- if ($user.enabled | default true) }}
 {{- $userName := $user.name | default $name }}
-{{- $userMetadataName := $user.metadataName | default (printf "%s-%s" $clusterRef $userName | include "com.klicktipp.slugify-string") }}
+{{- $userMetadataName := $user.metadataName | default (printf "%s-%s" $clusterRef $userName | include "com.stackcrate.slugify-string") }}
 {{- $tags := $user.tags | default (list) }}
-{{- $secretName := $user.existingSecret | default (printf "%s-%s" $clusterRef $userName | include "com.klicktipp.slugify-string") }}
+{{- $secretName := $user.existingSecret | default (printf "%s-%s" $clusterRef $userName | include "com.stackcrate.slugify-string") }}
 ---
 apiVersion: rabbitmq.com/v1beta1
 kind: User
@@ -41,7 +41,7 @@ stringData:
 {{- $permissionEnabled := hasKey $permission "enabled" | ternary $permission.enabled (hasKey $permissionDefaults "enabled" | ternary $permissionDefaults.enabled true) }}
 {{- if $permissionEnabled }}
 {{- $vhost := coalesce $user.vhost $permission.vhost $permissionDefaults.vhost $defaultVhost }}
-{{- $permissionName := $permission.name | default (printf "%s-%s" $clusterRef $userName) | include "com.klicktipp.slugify-string" }}
+{{- $permissionName := $permission.name | default (printf "%s-%s" $clusterRef $userName) | include "com.stackcrate.slugify-string" }}
 {{- $permissionMetadataName := $permission.metadataName | default $permissionName }}
 {{- $permissionReferenceType := hasKey $permission "referenceType" | ternary $permission.referenceType ($permissionDefaults.referenceType | default "userReference") }}
 {{- if and (ne $permissionReferenceType "userReference") (ne $permissionReferenceType "user") }}

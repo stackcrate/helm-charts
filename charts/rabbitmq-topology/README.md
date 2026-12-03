@@ -8,7 +8,7 @@ Helm chart to manage RabbitMQ topology resources via RabbitMQ Topology Operator 
 
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 * <https://www.rabbitmq.com/kubernetes/operator/using-topology-operator>
 * <https://github.com/rabbitmq/messaging-topology-operator>
 
