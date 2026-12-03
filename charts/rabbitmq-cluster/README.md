@@ -94,7 +94,7 @@ rabbitmq:
     persistence:
       enabled: true
       storage: 20Gi
-      storageClassName: kt-gp3
+      storageClassName: gp3
 ```
 
 ### 2. Cluster + topology subchart

@@ -1,6 +1,6 @@
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/stackcrate)](https://artifacthub.io/packages/search?repo=stackcrate)
 
-# KT Helm Charts
+# Helm Charts
 
 ## Helm Chart Repo Usage
 
