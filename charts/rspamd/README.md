@@ -4,7 +4,7 @@
 
 A Helm chart for deploying Rspamd on Kubernetes
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 ## Maintainers
 
 | Name | Email | Url |

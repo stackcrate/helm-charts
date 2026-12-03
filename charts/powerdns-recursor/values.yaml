@@ -60,7 +60,7 @@ transparentDNS:
   interceptor:
     image:
       # -- Image used for the transparent DNS init/interceptor containers.
-      repository: ghcr.io/klicktipp/pdns-transparent-dns
+      repository: ghcr.io/stackcrate/pdns-transparent-dns
       # -- Image tag of the transparent DNS init/interceptor image.
       tag: 0.1.3
       # -- Pull policy for the interceptor helper image.

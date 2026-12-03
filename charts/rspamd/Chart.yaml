@@ -11,7 +11,7 @@ keywords:
   - spam-filter
   - mta
   - email
-home: https://github.com/klicktipp/helm-charts
+home: https://github.com/stackcrate/helm-charts
 icon: https://avatars.githubusercontent.com/u/21975367?s=200&v=4
 sources:
   - https://github.com/rspamd/rspamd

@@ -4,7 +4,7 @@
 
 A Helm chart for running the OpenAI Secure MCP Tunnel client in Kubernetes.
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 ## Maintainers
 
 | Name | Email | Url |
@@ -12,7 +12,7 @@ A Helm chart for running the OpenAI Secure MCP Tunnel client in Kubernetes.
 | vquie |  | <https://github.com/vquie> |
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 * <https://github.com/openai/tunnel-client>
 
 ## Deployment Model
@@ -111,9 +111,9 @@ For production rollouts, prefer one of these image supply-chain patterns:
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | replicaCount | int | `1` | Number of tunnel-client pods to run. |
-| image | object | `{"digest":"","pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"klicktipp/openai-tunnel-client","tag":""}` | Container image configuration for `openai/tunnel-client`. |
+| image | object | `{"digest":"","pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"stackcrate/openai-tunnel-client","tag":""}` | Container image configuration for `openai/tunnel-client`. |
 | image.registry | string | `"ghcr.io"` | Optional image registry prefix. |
-| image.repository | string | `"klicktipp/openai-tunnel-client"` | Image repository name. |
+| image.repository | string | `"stackcrate/openai-tunnel-client"` | Image repository name. |
 | image.tag | string | `""` | Image tag. When empty, the chart appVersion is used. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy. |
 | image.digest | string | `""` | Optional image digest overriding the tag-based reference. |
