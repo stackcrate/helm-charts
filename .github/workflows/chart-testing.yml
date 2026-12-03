@@ -123,7 +123,23 @@ jobs:
             target_branch="${{ github.base_ref }}"
           fi
 
-          ct lint --config .github/ct.yaml --target-branch "${target_branch}"
+          shopt -s nullglob
+          while IFS= read -r chart; do
+            [ -z "${chart}" ] && continue
+            lint_args=(--config .github/ct.yaml --target-branch "${target_branch}" --charts "${chart}")
+            chart_type="$(python3 -c 'import sys, yaml; print(yaml.safe_load(open(sys.argv[1])).get("type", "application"))' "${chart}/Chart.yaml")"
+
+            if [ "${chart_type}" = "library" ] && [ ! -f "${chart}/values.yaml" ]; then
+              # ct unconditionally lints values.yaml. Library charts may omit it;
+              # lint their existing YAML files and keep all other ct checks.
+              yamllint --config-file .yamllint "${chart}/Chart.yaml" "${chart}"/ci/*-values.yaml
+              lint_args+=(--validate-yaml=false)
+            fi
+
+            ct lint "${lint_args[@]}"
+          done <<'EOF'
+          ${{ steps.changed.outputs.charts }}
+          EOF
 
       - name: Skip when no chart changed
         if: steps.changed.outputs.changed != 'true'

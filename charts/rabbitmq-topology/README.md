@@ -1,6 +1,6 @@
 # rabbitmq-topology
 
-![Version: 1.2.1](https://img.shields.io/badge/Version-1.2.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.20.3](https://img.shields.io/badge/AppVersion-1.20.3-informational?style=flat-square)
+![Version: 1.2.2](https://img.shields.io/badge/Version-1.2.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 1.20.3](https://img.shields.io/badge/AppVersion-1.20.3-informational?style=flat-square)
 
 Helm chart to manage RabbitMQ topology resources via RabbitMQ Topology Operator CRDs.
 
@@ -8,7 +8,7 @@ Helm chart to manage RabbitMQ topology resources via RabbitMQ Topology Operator 
 
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 * <https://www.rabbitmq.com/kubernetes/operator/using-topology-operator>
 * <https://github.com/rabbitmq/messaging-topology-operator>
 

@@ -1,10 +1,10 @@
 # n8n
 
-![Version: 1.17.0](https://img.shields.io/badge/Version-1.17.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.49.8](https://img.shields.io/badge/AppVersion-2.49.8-informational?style=flat-square)
+![Version: 1.17.1](https://img.shields.io/badge/Version-1.17.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.49.8](https://img.shields.io/badge/AppVersion-2.49.8-informational?style=flat-square)
 
 Helm Chart for deploying n8n on Kubernetes, a fair-code workflow automation platform with native AI capabilities for technical teams. Easily automate tasks across different services.
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 
 ## Maintainers
 
@@ -14,7 +14,7 @@ Helm Chart for deploying n8n on Kubernetes, a fair-code workflow automation plat
 
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 * <https://github.com/n8n-io/n8n>
 * <https://n8n.io/>
 

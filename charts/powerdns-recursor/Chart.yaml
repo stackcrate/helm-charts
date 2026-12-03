@@ -2,14 +2,14 @@ apiVersion: v2
 name: powerdns-recursor
 description: Helm chart for deploying PowerDNS Recursor on Kubernetes
 type: application
-version: 0.4.15
+version: 0.4.16
 # renovate: datasource=docker depName=powerdns/pdns-recursor-54
 appVersion: 5.4.9
 keywords:
   - dns
   - powerdns
   - recursor
-home: https://github.com/klicktipp/helm-charts
+home: https://github.com/stackcrate/helm-charts
 icon: https://avatars.githubusercontent.com/u/1282630?s=200&v=4
 sources:
   - https://github.com/PowerDNS/pdns

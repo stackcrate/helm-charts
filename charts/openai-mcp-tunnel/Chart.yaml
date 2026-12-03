@@ -2,8 +2,8 @@ apiVersion: v2
 name: openai-mcp-tunnel
 description: A Helm chart for running the OpenAI Secure MCP Tunnel client in Kubernetes.
 type: application
-version: 0.2.1
-# renovate: datasource=docker depName=ghcr.io/klicktipp/openai-tunnel-client
+version: 0.2.2
+# renovate: datasource=docker depName=ghcr.io/stackcrate/openai-tunnel-client
 appVersion: "0.0.20"
 keywords:
   - openai
@@ -11,9 +11,9 @@ keywords:
   - tunnel
   - codex
   - chatgpt
-home: https://github.com/klicktipp/helm-charts
+home: https://github.com/stackcrate/helm-charts
 sources:
-  - https://github.com/klicktipp/helm-charts
+  - https://github.com/stackcrate/helm-charts
   - https://github.com/openai/tunnel-client
 annotations:
   artifacthub.io/links: |

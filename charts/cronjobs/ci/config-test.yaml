@@ -1,8 +1,0 @@
-# use extra values files to separate config and scripts
-configMaps:
-  config:
-    data:
-      test.txt: |-
-        some text
-
-        and some more

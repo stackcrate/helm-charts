@@ -1,10 +1,10 @@
 # snds-exporter
 
-![Version: 0.2.5](https://img.shields.io/badge/Version-0.2.5-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.2.4](https://img.shields.io/badge/AppVersion-v0.2.4-informational?style=flat-square)
+![Version: 0.2.6](https://img.shields.io/badge/Version-0.2.6-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.2.4](https://img.shields.io/badge/AppVersion-v0.2.4-informational?style=flat-square)
 
 A Helm chart for running the snds-exporter with OAuth token files in Kubernetes.
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 ## Maintainers
 
 | Name | Email | Url |
@@ -12,7 +12,7 @@ A Helm chart for running the snds-exporter with OAuth token files in Kubernetes.
 | vquie |  | <https://github.com/vquie> |
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 
 ## Authentication Model
 
@@ -70,9 +70,9 @@ The chart creates the required Role and RoleBinding for this Secret patch flow w
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | replicaCount | int | `1` | Number of snds-exporter pods to run. |
-| image | object | `{"pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"klicktipp/snds-exporter","tag":""}` | Container image configuration. |
+| image | object | `{"pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"stackcrate/snds-exporter","tag":""}` | Container image configuration. |
 | image.registry | string | `"ghcr.io"` | Optional image registry prefix. |
-| image.repository | string | `"klicktipp/snds-exporter"` | Image repository name. |
+| image.repository | string | `"stackcrate/snds-exporter"` | Image repository name. |
 | image.tag | string | `""` | Image tag. When empty, the chart appVersion is used. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy. |
 | imagePullSecrets | list | `[]` | Image pull secrets for the pod. |

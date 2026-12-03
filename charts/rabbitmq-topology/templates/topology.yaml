@@ -19,7 +19,7 @@
 {{- $queueAutoDelete := hasKey $queue "autoDelete" | ternary $queue.autoDelete (hasKey $queueDefaults "autoDelete" | ternary $queueDefaults.autoDelete false) }}
 {{- $queueVhost := $queue.vhost | default ($queueDefaults.vhost | default $defaultVhost) }}
 {{- $queueArguments := mergeOverwrite (deepCopy $queueArgumentDefaults) ($queue.arguments | default (dict)) }}
-{{- $queueMetadataName := $queue.metadataName | default ((printf "%s-%s-%s" $clusterRef $queueVhost $queueName) | include "com.klicktipp.slugify-string") }}
+{{- $queueMetadataName := $queue.metadataName | default ((printf "%s-%s-%s" $clusterRef $queueVhost $queueName) | include "com.stackcrate.slugify-string") }}
 
 ---
 apiVersion: rabbitmq.com/v1beta1
@@ -47,7 +47,7 @@ spec:
 {{- $exchangeType := $queueExchange.type | default ($queueExchangeDefaults.type | default "fanout") }}
 {{- $exchangeDurable := hasKey $queueExchange "durable" | ternary $queueExchange.durable (hasKey $queueExchangeDefaults "durable" | ternary $queueExchangeDefaults.durable true) }}
 {{- $exchangeAutoDelete := hasKey $queueExchange "autoDelete" | ternary $queueExchange.autoDelete (hasKey $queueExchangeDefaults "autoDelete" | ternary $queueExchangeDefaults.autoDelete false) }}
-{{- $queueExchangeMetadataName := $queueExchange.metadataName | default ((printf "%s-%s-%s" $clusterRef $queueVhost $exchangeName) | include "com.klicktipp.slugify-string") }}
+{{- $queueExchangeMetadataName := $queueExchange.metadataName | default ((printf "%s-%s-%s" $clusterRef $queueVhost $exchangeName) | include "com.stackcrate.slugify-string") }}
 ---
 apiVersion: rabbitmq.com/v1beta1
 kind: Exchange
@@ -75,7 +75,7 @@ spec:
 {{- $bindingName := $binding.name | default $queueName }}
 {{- $routingKey := $binding.routingKey | default "" }}
 {{- $bindingSource := $binding.source | default ($queueExchange.name | default $queueName) }}
-{{- $queueBindingMetadataName := $binding.metadataName | default ((printf "%s-%s-%s" $clusterRef $queueVhost $bindingName) | include "com.klicktipp.slugify-string") }}
+{{- $queueBindingMetadataName := $binding.metadataName | default ((printf "%s-%s-%s" $clusterRef $queueVhost $bindingName) | include "com.stackcrate.slugify-string") }}
 ---
 apiVersion: rabbitmq.com/v1beta1
 kind: Binding
@@ -110,7 +110,7 @@ spec:
 {{- $exchangeDurable := hasKey $exchange "durable" | ternary $exchange.durable (hasKey $exchangeDefaults "durable" | ternary $exchangeDefaults.durable true) }}
 {{- $exchangeAutoDelete := hasKey $exchange "autoDelete" | ternary $exchange.autoDelete (hasKey $exchangeDefaults "autoDelete" | ternary $exchangeDefaults.autoDelete false) }}
 {{- $exchangeVhost := $exchange.vhost | default ($exchangeDefaults.vhost | default $defaultVhost) }}
-{{- $exchangeMetadataName := $exchange.metadataName | default ((printf "%s-%s-%s" $clusterRef $exchangeVhost $exchangeName) | include "com.klicktipp.slugify-string") }}
+{{- $exchangeMetadataName := $exchange.metadataName | default ((printf "%s-%s-%s" $clusterRef $exchangeVhost $exchangeName) | include "com.stackcrate.slugify-string") }}
 ---
 apiVersion: rabbitmq.com/v1beta1
 kind: Exchange
@@ -145,7 +145,7 @@ spec:
 {{- $bindingSource := required (printf "rabbitmq.topology.bindings.%s.source is required" $name) $binding.source }}
 {{- $bindingDestination := required (printf "rabbitmq.topology.bindings.%s.destination is required" $name) $binding.destination }}
 {{- $routingKey := $binding.routingKey | default "" }}
-{{- $bindingMetadataName := $binding.metadataName | default ((printf "%s-%s-%s" $clusterRef $bindingVhost $bindingName) | include "com.klicktipp.slugify-string") }}
+{{- $bindingMetadataName := $binding.metadataName | default ((printf "%s-%s-%s" $clusterRef $bindingVhost $bindingName) | include "com.stackcrate.slugify-string") }}
 ---
 apiVersion: rabbitmq.com/v1beta1
 kind: Binding
@@ -183,7 +183,7 @@ spec:
 {{- $applyTo := required (printf "rabbitmq.topology.policies.%s.applyTo is required" $name) ($policy.applyTo | default $policyDefaults.applyTo) }}
 {{- $definition := required (printf "rabbitmq.topology.policies.%s.definition is required" $name) $policy.definition }}
 {{- $policyVhost := $policy.vhost | default ($policyDefaults.vhost | default $defaultVhost) }}
-{{- $policyMetadataName := $policy.metadataName | default ((printf "%s-%s-%s" $clusterRef $policyVhost $policyName) | include "com.klicktipp.slugify-string") }}
+{{- $policyMetadataName := $policy.metadataName | default ((printf "%s-%s-%s" $clusterRef $policyVhost $policyName) | include "com.stackcrate.slugify-string") }}
 apiVersion: rabbitmq.com/v1beta1
 kind: Policy
 metadata:

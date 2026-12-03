@@ -8,7 +8,7 @@ image:
   # -- Optional image registry prefix.
   registry: ghcr.io
   # -- Image repository name.
-  repository: klicktipp/snds-exporter
+  repository: stackcrate/snds-exporter
   # -- Image tag. When empty, the chart appVersion is used.
   tag: ""
   # -- Image pull policy.

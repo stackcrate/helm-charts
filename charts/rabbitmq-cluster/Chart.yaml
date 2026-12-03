@@ -3,13 +3,13 @@ apiVersion: v2
 name: rabbitmq-cluster
 description: Helm chart to define a RabbitMQ cluster via official rabbitmq.com CRDs (RabbitmqCluster).
 type: application
-version: 3.4.0
+version: 3.4.1
 # renovate: datasource=docker depName=ghcr.io/rabbitmq/cluster-operator
 appVersion: 2.23.0
 home: https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
 icon: https://avatars.githubusercontent.com/u/96669?s=200&v=4
 sources:
-  - https://github.com/klicktipp/helm-charts
+  - https://github.com/stackcrate/helm-charts
   - https://www.rabbitmq.com/kubernetes/operator/operator-overview.html
   - https://github.com/rabbitmq/cluster-operator
 keywords:
@@ -19,10 +19,10 @@ keywords:
   - messaging
   - amqp
 dependencies:
-  - name: klicktipp-common
-    version: 1.0.2
-    repository: "file://../klicktipp-common"
+  - name: stackcrate-common
+    version: 1.0.3
+    repository: "file://../stackcrate-common"
   - name: rabbitmq-topology
-    version: 1.2.1
+    version: 1.2.2
     repository: "file://../rabbitmq-topology"
     condition: rabbitmq-topology.enabled

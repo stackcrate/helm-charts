@@ -3,7 +3,7 @@ apiVersion: v2
 name: rspamd
 description: A Helm chart for deploying Rspamd on Kubernetes
 type: application
-version: 1.8.0
+version: 1.8.1
 # renovate: datasource=github-releases depName=rspamd/rspamd
 appVersion: 4.3.1
 keywords:
@@ -11,7 +11,7 @@ keywords:
   - spam-filter
   - mta
   - email
-home: https://github.com/klicktipp/helm-charts
+home: https://github.com/stackcrate/helm-charts
 icon: https://avatars.githubusercontent.com/u/21975367?s=200&v=4
 sources:
   - https://github.com/rspamd/rspamd

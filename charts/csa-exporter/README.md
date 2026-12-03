@@ -1,10 +1,10 @@
 # csa-exporter
 
-![Version: 0.1.4](https://img.shields.io/badge/Version-0.1.4-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.3.1](https://img.shields.io/badge/AppVersion-0.3.1-informational?style=flat-square)
+![Version: 0.1.5](https://img.shields.io/badge/Version-0.1.5-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.3.1](https://img.shields.io/badge/AppVersion-0.3.1-informational?style=flat-square)
 
 A Helm chart for Kubernetes to scrape the CSA stats API.
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 ## Maintainers
 
 | Name | Email | Url |
@@ -12,7 +12,7 @@ A Helm chart for Kubernetes to scrape the CSA stats API.
 | vquie |  | <https://github.com/vquie> |
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 
 ## Authentication
 
@@ -43,9 +43,9 @@ The chart exposes optional runtime overrides through `env.*` values:
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | replicaCount | int | `1` | Number of csa-exporter pods to run. |
-| image | object | `{"digest":"","pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"klicktipp/csa-exporter","tag":""}` | Container image configuration. |
+| image | object | `{"digest":"","pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"stackcrate/csa-exporter","tag":""}` | Container image configuration. |
 | image.registry | string | `"ghcr.io"` | Optional image registry prefix. |
-| image.repository | string | `"klicktipp/csa-exporter"` | Image repository name. |
+| image.repository | string | `"stackcrate/csa-exporter"` | Image repository name. |
 | image.tag | string | `""` | Image tag. When empty, the chart appVersion is used. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy. |
 | image.digest | string | `""` | Optional image digest overriding the tag-based reference. |

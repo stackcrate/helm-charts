@@ -2,7 +2,7 @@
 {{- range $key, $vhost := .Values.rabbitmq.vhosts }}
 {{- if (hasKey $vhost "enabled" | ternary $vhost.enabled true) }}
 {{- $vhostName := $vhost.name | default $key }}
-{{- $vhostMetadataName := $vhost.metadataName | default ((printf "%s-%s" $clusterRef $vhostName) | include "com.klicktipp.slugify-string") }}
+{{- $vhostMetadataName := $vhost.metadataName | default ((printf "%s-%s" $clusterRef $vhostName) | include "com.stackcrate.slugify-string") }}
 ---
 apiVersion: rabbitmq.com/v1beta1
 kind: Vhost

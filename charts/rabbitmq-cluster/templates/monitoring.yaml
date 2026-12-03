@@ -13,7 +13,7 @@
 apiVersion: monitoring.coreos.com/v1
 kind: PrometheusRule
 metadata:
-  name: {{ (printf "%s-%s-%s-unroutable" $clusterRef $vhost $queueName) | include "com.klicktipp.slugify-string" | quote }}
+  name: {{ (printf "%s-%s-%s-unroutable" $clusterRef $vhost $queueName) | include "com.stackcrate.slugify-string" | quote }}
   labels:
     {{- include "rabbitmq-cluster.labels" $ | nindent 4 }}
 spec:

@@ -1,9 +1,9 @@
 dependencies:
-- name: klicktipp-common
-  repository: file://../klicktipp-common
-  version: 1.0.2
+- name: stackcrate-common
+  repository: file://../stackcrate-common
+  version: 1.0.3
 - name: rabbitmq-topology
   repository: file://../rabbitmq-topology
-  version: 1.2.1
-digest: sha256:57987f2a9f648e7c1cea16bcc2cdd2d713a7ff1cdf4e48d816befd5f2ec6af92
-generated: "2026-09-23T13:18:34.996484673+02:00"
+  version: 1.2.2
+digest: sha256:60342fbc697c0774aa0d30bcffcf62e9ca0438fbb32ac69ee326333ef6e46147
+generated: "2026-12-03T13:28:43.688484+01:00"

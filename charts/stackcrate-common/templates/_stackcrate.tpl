@@ -1,7 +1,7 @@
 {{/*
 slugify the string to be (k8s) DNS name compatible
 */}}
-{{- define "com.klicktipp.slugify-string" -}}
+{{- define "com.stackcrate.slugify-string" -}}
 {{- /* 1) Make sure we’re working with a string, and lowercase it */ -}}
 {{- $text := . | toString | lower -}}
 

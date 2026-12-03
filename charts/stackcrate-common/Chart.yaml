@@ -1,0 +1,6 @@
+apiVersion: v2
+name: stackcrate-common
+description: A Helm library chart for common templates
+type: library
+version: 1.0.3
+appVersion: 1.0.0
