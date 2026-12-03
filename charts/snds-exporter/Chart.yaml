@@ -3,16 +3,16 @@ name: snds-exporter
 description: A Helm chart for running the snds-exporter with OAuth token files in Kubernetes.
 type: application
 version: 0.2.5
-# renovate: datasource=docker depName=ghcr.io/klicktipp/snds-exporter
+# renovate: datasource=docker depName=ghcr.io/stackcrate/snds-exporter
 appVersion: "v0.2.4"
 keywords:
   - snds
   - exporter
   - prometheus
   - microsoft
-home: https://github.com/klicktipp/helm-charts
+home: https://github.com/stackcrate/helm-charts
 sources:
-  - https://github.com/klicktipp/helm-charts
+  - https://github.com/stackcrate/helm-charts
 maintainers:
   - name: vquie
     url: https://github.com/vquie

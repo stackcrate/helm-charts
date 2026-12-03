@@ -8,7 +8,7 @@ image:
   # -- Optional image registry prefix.
   registry: ghcr.io
   # -- Image repository name.
-  repository: klicktipp/csa-exporter
+  repository: stackcrate/csa-exporter
   # -- Image tag. When empty, the chart appVersion is used.
   tag: ""
   # -- Image pull policy.

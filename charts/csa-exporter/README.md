@@ -4,7 +4,7 @@
 
 A Helm chart for Kubernetes to scrape the CSA stats API.
 
-**Homepage:** <https://github.com/klicktipp/helm-charts>
+**Homepage:** <https://github.com/stackcrate/helm-charts>
 ## Maintainers
 
 | Name | Email | Url |
@@ -12,7 +12,7 @@ A Helm chart for Kubernetes to scrape the CSA stats API.
 | vquie |  | <https://github.com/vquie> |
 ## Source Code
 
-* <https://github.com/klicktipp/helm-charts>
+* <https://github.com/stackcrate/helm-charts>
 
 ## Authentication
 
@@ -43,9 +43,9 @@ The chart exposes optional runtime overrides through `env.*` values:
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
 | replicaCount | int | `1` | Number of csa-exporter pods to run. |
-| image | object | `{"digest":"","pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"klicktipp/csa-exporter","tag":""}` | Container image configuration. |
+| image | object | `{"digest":"","pullPolicy":"IfNotPresent","registry":"ghcr.io","repository":"stackcrate/csa-exporter","tag":""}` | Container image configuration. |
 | image.registry | string | `"ghcr.io"` | Optional image registry prefix. |
-| image.repository | string | `"klicktipp/csa-exporter"` | Image repository name. |
+| image.repository | string | `"stackcrate/csa-exporter"` | Image repository name. |
 | image.tag | string | `""` | Image tag. When empty, the chart appVersion is used. |
 | image.pullPolicy | string | `"IfNotPresent"` | Image pull policy. |
 | image.digest | string | `""` | Optional image digest overriding the tag-based reference. |
